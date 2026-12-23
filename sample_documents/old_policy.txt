@@ -1,0 +1,20 @@
+ACME ORGANIZATION
+EMPLOYEE REIMBURSEMENT POLICY
+Version 1.0
+
+Section 1. Purpose
+This policy explains the reimbursement process for eligible employees.
+
+Section 2. Eligibility
+2.1 Full-time employees may submit eligible business expense claims.
+2.2 Claims must include original receipts and manager approval.
+
+Section 3. Submission deadline
+3.1 Employees may submit reimbursement claims within 30 days of the expense date.
+
+Section 4. Data handling
+4.1 Finance may retain reimbursement records for six months.
+4.2 Employee financial information must be handled confidentially.
+
+Section 5. Payment
+5.1 Approved claims will be paid in the next monthly payment cycle.
